@@ -1,13 +1,14 @@
 class Student:
-    print("Oython read the Student blueprint")
+    print("python read the Student Blueprint")
     school = "Sunrise School"
     grade = 10
-    print("Class variable grade:", grade)
+    print("Class variable grade: ", grade)
+
 anna = Student()
 ryan = Student()
 print("anna is a", type(anna))
-print("anna's school:", anna.school, "Ryan's grade:", ryan.grade)
-new_grade = int(input("New class grade?"))
+print("anna's school:", anna.school, " ryan's grade:", ryan.grade)
+new_grade = int(input("New class grade? "))
 Student.grade = new_grade
 print("After changing the class grade: anna", anna.grade, " ryan", ryan.grade)
 anna.grade = 12
